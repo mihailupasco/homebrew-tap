@@ -1,8 +1,8 @@
 class Fivehour < Formula
   desc "Claude Code usage in the menu bar, with a hand-off to your next account"
   homepage "https://github.com/mihailupasco/fivehour"
-  url "https://github.com/mihailupasco/fivehour/archive/refs/tags/v1.0.0.tar.gz"
-  sha256 "0af6bc9db4e102cef8e2817ec08049346086967802e14390e8beb77566a396f8"
+  url "https://github.com/mihailupasco/fivehour/archive/refs/tags/v1.0.1.tar.gz"
+  sha256 "59dac52175c5920965bc198267d014e9832294479aca743c69a82525956ade88"
   license "MIT"
   head "https://github.com/mihailupasco/fivehour.git", branch: "main"
 
