@@ -1,8 +1,8 @@
 class Fivehour < Formula
   desc "Claude Code usage in the menu bar, with a hand-off to your next account"
   homepage "https://github.com/mihailupasco/fivehour"
-  url "https://github.com/mihailupasco/fivehour/archive/refs/tags/v1.0.1.tar.gz"
-  sha256 "59dac52175c5920965bc198267d014e9832294479aca743c69a82525956ade88"
+  url "https://github.com/mihailupasco/fivehour/archive/refs/tags/v1.1.1.tar.gz"
+  sha256 "e770c18c6a45e76a39d039e24e5afbe8d2b25694eb4d2a3287ae8fef1a64302a"
   license "MIT"
   head "https://github.com/mihailupasco/fivehour.git", branch: "main"
 
@@ -17,13 +17,11 @@ class Fivehour < Formula
 
   def caveats
     <<~EOS
-      Copy Fivehour to Applications and open it:
-        cp -R #{opt_prefix}/Fivehour.app /Applications/
-        open /Applications/Fivehour.app
+      Open Fivehour once and it offers to copy itself to Applications:
+        open #{opt_prefix}/Fivehour.app
 
-      After `brew upgrade fivehour`, quit Fivehour and copy it again:
-        rm -rf /Applications/Fivehour.app
-        cp -R #{opt_prefix}/Fivehour.app /Applications/
+      After `brew upgrade fivehour`, run the same command: the new version
+      replaces the copy in Applications.
     EOS
   end
 
